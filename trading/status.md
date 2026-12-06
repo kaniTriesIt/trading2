@@ -1,4 +1,4 @@
 # Watcher status
 
-- Last run: 2026-12-05T18:55:36.480Z — ABORTED, watchlist unchanged
+- Last run: 2026-12-06T00:55:06.733Z — ABORTED, watchlist unchanged
 - Reason: HTTP 401 from public-api.birdeye.so
